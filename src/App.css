@@ -76,6 +76,38 @@ body {
   background: #244631;
 }
 
+.login-options a {
+  display: inline-block;
+  padding: 16px 28px;
+  min-width: 190px;
+  border-radius: 10px;
+  background: #315b43;
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.login-options a:hover {
+  background: #244631;
+}
+
+.back-button {
+  display: inline-block;
+  padding: 12px 22px;
+  margin-top: 24px;
+  border-radius: 8px;
+  background: #315b43;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+.back-button:hover {
+  background: #244631;
+}
+
 #spacer {
   height: 40px;
 }
