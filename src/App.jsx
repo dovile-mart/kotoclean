@@ -24,7 +24,7 @@ function App() {
     }
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/kotoclean">
       <Routes>
         <Route path="/" element={user ? <Employee/> : <Home />} />
         <Route path="/manager" element={user ? <Manager /> : <Home/>} />
