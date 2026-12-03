@@ -1,16 +1,47 @@
-# React + Vite
+# KotoClean – Siivousyrityksen vuorosuunnittelun minidemo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Projektin kuvaus
 
-Currently, two official plugins are available:
+KotoClean on selaimessa toimiva minidemo, jonka tarkoituksena on helpottaa siivousyrityksen päivittäistä työnjohtoa ja työntekijöiden sijoittamista eri työpisteisiin.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Sovelluksessa voidaan tarkastella työpisteitä sekä niihin koulutettuja vakituisia työntekijöitä ja sijaisia. Tavoitteena on helpottaa työvuorojen suunnittelua ja työntekijöiden korvaamista poikkeustilanteissa.
 
-## React Compiler
+## Keskeiset ominaisuudet
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Kirjautuminen työntekijän tai esihenkilön tunnuksilla.
+- Erilliset näkymät työntekijälle ja esihenkilölle.
+- Työntekijä näkee hänelle määritellyt työpisteet.
+- Työpisteille voidaan määritellä vakituiset työntekijät ja sijaiset.
+- Esihenkilö voi tarkastella työpisteiden henkilöstötilannetta.
+- Poikkeustilanteena voidaan käsitellä työntekijän poissaoloa ja sijaisen tarvetta.
 
-## Expanding the ESLint configuration
+## Teknologiat
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- Vite
+- React Router
+- Firebase Authentication
+- Cloud Firestore
+
+## Demoympäristö
+
+Sovellus käyttää kuvitteellisia esimerkkityöntekijöitä ja työpisteitä. Se on erillinen demototeutus, eikä sillä ole yhteyksiä oikean yrityksen järjestelmiin tai henkilötietoihin.
+
+## Käynnistäminen
+
+Asenna riippuvuudet:
+
+```bash
+npm install
+```
+
+Käynnistä sovellus:
+
+```bash
+npm run dev
+```
+
+## Projektin tila
+
+Projekti on kehitysvaiheessa, mutta tässä on viimeisin toimiva versio (https://dovile-mart.github.io/kotoclean/)
