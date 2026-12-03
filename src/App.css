@@ -101,7 +101,8 @@ body {
   color: white;
   text-decoration: none;
   font-size: 15px;
-  transition: background 0.2s;
+  line-height: normal;
+  border: none;
 }
 
 .back-button:hover {

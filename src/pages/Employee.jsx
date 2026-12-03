@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { employees, workplaces } from "../data/demoData.js";
+import { signOut } from "firebase/auth";
+import { auth } from "../firebase.js";
 
 function Employee() {
   const [selectedEmployeeId, setSelectedEmployeeId] = useState(1);
@@ -14,11 +16,22 @@ function Employee() {
       workplace.substituteEmployees.includes(currentEmployee.id),
   );
 
+  async function handleLogout() {
+    try {
+      await signOut(auth);
+    } catch (error) {
+      console.error("Uloskirjautuminen epäonnistui:", error);
+    }
+  }
+
   return (
     <main>
       <Link to="/" className="back-button">
         Etusivulle
       </Link>
+      <button onClick={handleLogout} className="back-button">
+        Kirjaudu ulos
+      </button>
       <h1>KotoClean</h1>
       <h2>Työntekijän näkymä</h2>
 

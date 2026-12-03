@@ -1,12 +1,26 @@
 import { Link } from "react-router-dom";
-import {employees, workplaces} from "../data/demoData.js";
+import { employees, workplaces } from "../data/demoData.js";
+import { signOut } from "firebase/auth";
+import { auth } from "../firebase.js";
 
 function Manager() {
-  return (
+    async function handleLogout() {
+        try {
+            await signOut(auth);
+        } catch (error) {
+            console.error("Uloskirjautuminen epäonnistui:", error);
+        }
+    }
+
+    return (
     <main>
       <Link to="/" className="back-button">
         Etusivulle
-      </Link>
+            </Link>
+            <button onClick={handleLogout} className="back-button">
+                Kirjaudu ulos
+            </button>
+
       <h1>KotoClean</h1>
       <h2>Esihenkilön näkymä</h2>
           <p>Tervetuloa esihenkilön työpöydälle!</p>
