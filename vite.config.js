@@ -8,5 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: 'https://github.com/dovile-mart/kotoclean',
+  base: '/kotoclean/',
 })
